@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Les patrons de Maman</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="catalogue">
+  <header class="entete">
+    <h1>Les patrons de Maman</h1>
+    <label for="recherche">Rechercher un patron</label>
+    <input id="recherche" type="search" placeholder="Titre ou type, par exemple : tanga" autocomplete="off">
+  </header>
+  <p id="message" role="status"></p>
+  <ul id="liste"></ul>
+</main>
+
+<main id="lecteur" hidden>
+  <div class="barre">
+    <a class="bouton" href="#">Retour</a>
+    <h2 id="titre-livret" tabindex="-1"></h2>
+    <span id="position"></span>
+    <div class="zoom">
+      <button class="bouton" id="moins" type="button" aria-label="Réduire">−</button>
+      <button class="bouton" id="plus" type="button" aria-label="Agrandir">+</button>
+    </div>
+  </div>
+  <p id="message-lecteur" role="status"></p>
+  <div id="pages"></div>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

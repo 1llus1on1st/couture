@@ -1,0 +1,67 @@
+[
+  {
+    "fichier": "kim.pdf",
+    "titre": "Kim",
+    "type": "Maillot de bain"
+  },
+  {
+    "fichier": "sun.pdf",
+    "titre": "Sun",
+    "type": "Maillot de bain"
+  },
+  {
+    "fichier": "pearl-brassiere.pdf",
+    "titre": "Pearl, brassière",
+    "type": "Haut de maillot de bain"
+  },
+  {
+    "fichier": "gigi-bandeau.pdf",
+    "titre": "Gigi, bandeau",
+    "type": "Haut de maillot de bain"
+  },
+  {
+    "fichier": "stella.pdf",
+    "titre": "Stella",
+    "type": "Haut"
+  },
+  {
+    "fichier": "mia.pdf",
+    "titre": "Mia",
+    "type": "Haut"
+  },
+  {
+    "fichier": "pearl-tanga.pdf",
+    "titre": "Pearl, tanga",
+    "type": "Tanga"
+  },
+  {
+    "fichier": "sun-tanga-fiche.pdf",
+    "titre": "Sun, tanga (fiche patron)",
+    "type": "Tanga"
+  },
+  {
+    "fichier": "leslie.pdf",
+    "titre": "Leslie",
+    "type": "Tanga"
+  },
+  {
+    "fichier": "rosa.pdf",
+    "titre": "Rosa",
+    "type": "Tanga"
+  },
+  {
+    "fichier": "layla.pdf",
+    "titre": "Layla",
+    "type": "Bas"
+  },
+  {
+    "fichier": "pamela.pdf",
+    "titre": "Pamela",
+    "type": "Short"
+  },
+  {
+    "fichier": "bowie.pdf",
+    "titre": "Bowie",
+    "type": "Sac"
+  }
+]
